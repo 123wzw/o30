@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-platform-backend"
+version = "1.0.0"
+description = "Local LLM Service Platform Backend with FastAPI, LoRA fine-tuning, and vLLM inference"
+requires-python = ">=3.9"
